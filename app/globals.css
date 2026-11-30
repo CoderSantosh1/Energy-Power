@@ -1,26 +1,88 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-navy-950: #050f26;
+  --color-navy-900: #0b1f44;
+  --color-navy-800: #12336b;
+  --color-navy-700: #1a4690;
+  --color-brand-400: #ffb13b;
+  --color-brand-500: #ff8a1e;
+  --color-brand-600: #ff6a00;
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-montserrat);
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* animation utilities: animate-fade-up, animate-float, ... */
+  --animate-fade-up: fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-fade-in: fade-in 1.2s ease both;
+  --animate-slide-left: slide-left 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-shine: shine 3.5s ease-in-out infinite;
+  --animate-marquee: marquee 30s linear infinite;
+  --animate-ken-burns: ken-burns 24s ease-in-out infinite alternate;
+  --animate-underline: underline 1.2s 1s cubic-bezier(0.22, 1, 0.36, 1) both;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes slide-left {
+    from { opacity: 0; transform: translateX(-60px) skewX(-6deg); }
+    to { opacity: 1; transform: translateX(0) skewX(0); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+  @keyframes shine {
+    0% { transform: translateX(-120%) skewX(-20deg); }
+    60%, 100% { transform: translateX(220%) skewX(-20deg); }
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes ken-burns {
+    from { transform: scale(1) translateX(0); }
+    to { transform: scale(1.08) translateX(-2%); }
+  }
+  @keyframes underline {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
   }
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-white text-slate-700 font-sans antialiased;
+}
+
+/* Scroll reveal (used by components/Reveal.tsx) */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal[data-from="left"] { transform: translateX(-50px); }
+.reveal[data-from="right"] { transform: translateX(50px); }
+.reveal[data-from="zoom"] { transform: scale(0.92); }
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
 }

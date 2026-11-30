@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 714" preserveAspectRatio="none">
+<defs>
+<linearGradient id="o" x1="0" x2="1"><stop offset="0" stop-color="#ff6a00"/><stop offset=".6" stop-color="#ffb13b"/><stop offset="1" stop-color="#ffb13b" stop-opacity="0"/></linearGradient>
+<linearGradient id="o2" x1="1" x2="0"><stop offset="0" stop-color="#ff6a00"/><stop offset=".6" stop-color="#ffb13b"/><stop offset="1" stop-color="#ffb13b" stop-opacity="0"/></linearGradient>
+<linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#1d5fd6" stop-opacity=".9"/><stop offset="1" stop-color="#1d5fd6" stop-opacity="0"/></linearGradient>
+<linearGradient id="bw" x1="0" x2="1"><stop offset="0" stop-color="#2f7dff" stop-opacity="0"/><stop offset=".6" stop-color="#2f7dff" stop-opacity=".8"/><stop offset="1" stop-color="#2f7dff"/></linearGradient>
+</defs>
+<!-- top-left blue swoosh -->
+<path d="M0 0H700C600 60 470 130 300 120 180 110 80 150 0 220Z" fill="#12336b" opacity=".8"/>
+<path d="M0 220C80 150 180 110 300 120 470 130 600 60 700 0" fill="none" stroke="url(#b)" stroke-width="10"/>
+<!-- top-left orange arc -->
+<path d="M0 240C60 150 200 100 360 92" fill="none" stroke="url(#o)" stroke-width="14" stroke-linecap="round"/>
+<path d="M0 280C40 210 120 160 230 140" fill="none" stroke="#ff8a1e" stroke-opacity=".35" stroke-width="5"/>
+<!-- blue wave under the refinery (right) -->
+<path d="M1260 250C1500 300 1700 360 2000 440" fill="none" stroke="url(#bw)" stroke-width="6"/>
+<path d="M1220 270C1480 330 1720 400 2000 470V0H2000Z" fill="none"/>
+<!-- bottom-left orange swoosh -->
+<path d="M0 560C200 560 320 600 440 625H0Z" fill="url(#o)"/>
+<path d="M0 580C160 585 280 610 380 625" fill="none" stroke="#ffd08a" stroke-opacity=".6" stroke-width="3"/>
+<!-- bottom-right orange swoosh -->
+<path d="M2000 560C1900 600 1800 618 1680 625H2000Z" fill="url(#o2)"/>
+</svg>

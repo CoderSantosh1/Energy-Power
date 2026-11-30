@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb13b"/>
+      <stop offset="1" stop-color="#ff6a00"/>
+    </linearGradient>
+    <style>
+      .gear { transform-origin: 30px 29px; animation: spin 14s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+  </defs>
+  <g class="gear">
+    <path fill="url(#g)" d="M27 6h6l1.2 5.6a22 22 0 0 1 5.3 2.2l4.8-3.1 4.2 4.2-3.1 4.8a22 22 0 0 1 2.2 5.3L53.2 26v6l-5.6 1.2a22 22 0 0 1-2.2 5.3l3.1 4.8-4.2 4.2-4.8-3.1a22 22 0 0 1-5.3 2.2L33 52.2h-6l-1.2-5.6a22 22 0 0 1-5.3-2.2l-4.8 3.1-4.2-4.2 3.1-4.8a22 22 0 0 1-2.2-5.3L6.8 32v-6l5.6-1.2a22 22 0 0 1 2.2-5.3l-3.1-4.8 4.2-4.2 4.8 3.1a22 22 0 0 1 5.3-2.2Z"/>
+    <circle cx="30" cy="29" r="13" fill="#0b1f44"/>
+  </g>
+  <path d="M21 29l7 7L50 12" stroke="#2f7dff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21 29l7 7L50 12" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
