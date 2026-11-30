@@ -1,14 +1,15 @@
-import { heroStats, marqueeItems } from "@/data/site";
+import { site, type IndustrixStatsData } from "@/data/index";
 import Counter from "./Counter";
 import Reveal from "./Reveal";
 
 export default function Stats() {
+  const { stats, marqueeItems }: IndustrixStatsData = site.stats;
   return (
     <section className="relative z-10 -mt-20 px-5">
       <Reveal from="zoom" className="mx-auto max-w-6xl">
         <div className="grid grid-cols-2 gap-px overflow-hidden rounded-3xl bg-slate-200 shadow-2xl shadow-navy-900/20 md:grid-cols-4">
-          {heroStats.map((s) => (
-            <div key={s.label} className="group bg-white p-6 text-center transition-colors hover:bg-navy-900 md:p-8">
+          {stats.map((s) => (
+            <div key={s.id} className="group bg-white p-6 text-center transition-colors hover:bg-navy-900 md:p-8">
               <div className="font-display text-3xl font-extrabold text-navy-900 transition-colors group-hover:text-brand-400 md:text-4xl">
                 <Counter value={s.value} suffix={s.suffix} />
               </div>

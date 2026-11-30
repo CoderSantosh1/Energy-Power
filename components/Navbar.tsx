@@ -2,8 +2,12 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { images, navLinks } from "@/data/site";
+import { site, type IndustrixHeaderData } from "@/data/index";
 import Icon from "./Icon";
+
+const data: IndustrixHeaderData = site.navbar;
+const brand = site.brand;
+const navLinks = data.navItems;
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -21,7 +25,7 @@ export default function Navbar() {
       { rootMargin: "-45% 0px -50% 0px" }
     );
     // also watch #contact so FAQ is no longer highlighted once "Get a Quote" is in view
-    [...navLinks.map((l) => l.href), "#contact"].forEach((href) => {
+    [...navLinks.map((l) => l.href), data.cta.href].forEach((href) => {
       const el = document.querySelector(href);
       if (el) io.observe(el);
     });
@@ -39,16 +43,16 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex max-w-7xl animate-fade-in items-center justify-between px-5 lg:px-8">
         <a href="#home" className="group flex items-center gap-2.5">
-          <Image src={images.logo} alt="Industrix logo" width={48} height={48} className="h-11 w-11 transition-transform duration-500 group-hover:scale-110" priority />
+          <Image src={data.logo.src} alt={data.logo.alt} width={48} height={48} className="h-11 w-11 transition-transform duration-500 group-hover:scale-110" priority />
           <span className="leading-tight">
-            <span className="block font-display text-2xl font-extrabold italic text-white">Industrix</span>
-            <span className="block text-[11px] tracking-wide text-blue-100/80">Industrial Solutions</span>
+            <span className="block font-display text-2xl font-extrabold italic text-white">{brand.name}</span>
+            <span className="block text-[11px] tracking-wide text-blue-100/80">{brand.tagline}</span>
           </span>
         </a>
 
         <ul className="hidden items-center gap-1 lg:flex">
           {navLinks.map((l) => (
-            <li key={l.href}>
+            <li key={l.id}>
               <a
                 href={l.href}
                 className={`relative px-4 py-2 text-[15px] font-semibold transition-colors ${
@@ -67,14 +71,14 @@ export default function Navbar() {
         </ul>
 
         <a
-          href="#contact"
-          onClick={() => setActive("#contact")}
+          href={data.cta.href}
+          onClick={() => setActive(data.cta.href)}
           className={`group relative hidden items-center gap-2 overflow-hidden rounded-full bg-gradient-to-r from-brand-500 to-brand-600 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-brand-600/40 transition-transform hover:-translate-y-0.5 lg:inline-flex ${
-            active === "#contact" ? "ring-2 ring-white/70 ring-offset-2 ring-offset-navy-900" : ""
+            active === data.cta.href ? "ring-2 ring-white/70 ring-offset-2 ring-offset-navy-900" : ""
           }`}
         >
           <span className="absolute inset-y-0 left-0 w-1/3 animate-shine bg-white/30" />
-          Get a Quote
+          {data.cta.label}
           <Icon name="arrow" className="h-4 w-4 transition-transform group-hover:translate-x-1" />
         </a>
 
@@ -87,15 +91,15 @@ export default function Navbar() {
       <div className={`overflow-hidden transition-all duration-500 lg:hidden ${open ? "max-h-[480px]" : "max-h-0"}`}>
         <ul className="mx-5 mt-3 space-y-1 rounded-2xl bg-navy-900/95 p-4 backdrop-blur">
           {navLinks.map((l) => (
-            <li key={l.href}>
+            <li key={l.id}>
               <a onClick={() => setOpen(false)} href={l.href} className={`block rounded-lg px-4 py-3 font-semibold ${active === l.href ? "bg-white/10 text-brand-500" : "text-white"}`}>
                 {l.label}
               </a>
             </li>
           ))}
           <li>
-            <a onClick={() => { setOpen(false); setActive("#contact"); }} href="#contact" className="mt-2 block rounded-full bg-brand-500 px-4 py-3 text-center font-bold text-white">
-              Get a Quote →
+            <a onClick={() => { setOpen(false); setActive(data.cta.href); }} href={data.cta.href} className="mt-2 block rounded-full bg-brand-500 px-4 py-3 text-center font-bold text-white">
+              {data.cta.label} →
             </a>
           </li>
         </ul>

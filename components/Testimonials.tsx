@@ -2,10 +2,12 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import { testimonialImages, testimonials } from "@/data/site";
+import { site, type IndustrixTestimonialData } from "@/data/index";
 import Icon from "./Icon";
 import Reveal from "./Reveal";
 
+const data: IndustrixTestimonialData = site.testimonial;
+const { testimonials, images: testimonialImages } = data;
 const n = testimonials.length;
 
 export default function Testimonials() {
@@ -50,13 +52,13 @@ export default function Testimonials() {
         <Reveal className="mx-auto max-w-2xl text-center">
           <span className="inline-flex items-center gap-3 font-display text-xl font-bold text-brand-500 md:text-2xl">
             <span className="h-[3px] w-12 rounded-full bg-brand-500" />
-            Testimonials
+            {data.badge}
           </span>
           <h2 className="mt-3 font-display text-4xl font-extrabold tracking-tight text-navy-900 md:text-6xl">
-            What Our <span className="text-brand-500">Clients</span> Say
+            {data.titlePrefix} <span className="text-brand-500">{data.titleHighlight}</span> {data.titleSuffix}
           </h2>
           <p className="mx-auto mt-5 max-w-lg text-base text-slate-600 md:text-lg">
-            Trusted by industries worldwide for our commitment to quality, safety and innovation.
+            {data.description}
           </p>
         </Reveal>
 
@@ -85,7 +87,7 @@ export default function Testimonials() {
 
               return (
                 <article
-                  key={t.name}
+                  key={t.id}
                   onClick={() => !active && setIndex(i)}
                   aria-hidden={!visible}
                   style={{
@@ -108,7 +110,7 @@ export default function Testimonials() {
                     <div className="relative w-full flex-1 pt-7 max-sm:text-center">
                       <span className="absolute top-0 right-0 font-display text-5xl leading-none font-black text-brand-500">&rdquo;</span>
                       <blockquote className="text-sm leading-relaxed text-navy-900 lg:text-[15px]">
-                        &ldquo;{t.quote}&rdquo;
+                        &ldquo;{t.text}&rdquo;
                       </blockquote>
                     </div>
                   </div>
@@ -119,8 +121,8 @@ export default function Testimonials() {
                       <h3 className="font-display text-lg font-bold text-navy-900">{t.name}</h3>
                       <p className="text-sm text-slate-600">{t.role}</p>
                     </div>
-                    <div className="flex shrink-0 gap-0.5 text-brand-500" aria-label="5 out of 5 stars">
-                      {Array.from({ length: 5 }).map((_, s) => (
+                    <div className="flex shrink-0 gap-0.5 text-brand-500" aria-label={`${t.rating} out of 5 stars`}>
+                      {Array.from({ length: t.rating }).map((_, s) => (
                         <svg key={s} viewBox="0 0 20 20" className="h-4 w-4" fill="currentColor" aria-hidden="true">
                           <path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9Z" />
                         </svg>
@@ -157,7 +159,7 @@ export default function Testimonials() {
             </button>
             {testimonials.map((t, i) => (
               <button
-                key={t.name}
+                key={t.id}
                 onClick={() => setIndex(i)}
                 aria-label={`Show testimonial ${i + 1}`}
                 className={`h-3.5 rounded-full transition-all duration-500 ${i === index ? "w-3.5 scale-125 bg-brand-500" : "w-3.5 bg-slate-300 hover:bg-navy-700"}`}

@@ -1,12 +1,6 @@
 
 import Image from "next/image";
-import {
-  footerImages,
-  footerLinks,
-  footerServices,
-  images,
-  socialLinks,
-} from "@/data/site";
+import { site, type IndustrixFooterData } from "@/data/index";
 import Reveal from "./Reveal";
 
 const glyph: Record<string, string> = {
@@ -51,6 +45,8 @@ const Heading = ({ children }: { children: string }) => (
 );
 
 export default function Footer() {
+  const data: IndustrixFooterData = site.footer;
+  const brand = site.brand;
   return (
     <footer className="relative isolate overflow-hidden bg-[#071533] text-blue-50/90">
 
@@ -67,7 +63,7 @@ export default function Footer() {
         }}
       >
         <Image
-          src={footerImages.refinery}
+          src={data.images.refinery}
           alt=""
           fill
           className="animate-ken-burns object-cover object-bottom"
@@ -77,7 +73,7 @@ export default function Footer() {
       <div className="absolute inset-0 -z-10 bg-gradient-to-b from-transparent via-[#071533]/40 to-[#071533]" />
 
       <Image
-        src={footerImages.waves}
+        src={data.images.waves}
         alt=""
         fill
         className="pointer-events-none -z-10 object-fill"
@@ -95,34 +91,34 @@ export default function Footer() {
         <Reveal from="left" className="col-span-2 min-w-0 lg:col-span-1 lg:pr-8">
           <a href="#home" className="group flex items-center gap-3 sm:gap-4">
             <Image
-              src={images.logo}
-              alt="Industrix logo"
+              src={data.logo.src}
+              alt={data.logo.alt}
               width={96}
               height={96}
               className="h-14 w-14 shrink-0 transition-transform duration-500 group-hover:rotate-12 sm:h-20 sm:w-20 lg:h-24 lg:w-24"
             />
             <span className="min-w-0 leading-tight">
               <span className="block font-display text-3xl font-extrabold italic text-white sm:text-4xl xl:text-5xl">
-                Industrix
+                {brand.name}
               </span>
               <span className="block text-sm text-blue-50 sm:text-lg lg:text-xl">
-                Industrial Solutions
+                {brand.tagline}
               </span>
             </span>
           </a>
 
           <p className="mt-5 max-w-md text-sm leading-relaxed sm:mt-7 sm:text-lg">
-            Innovative Energy &amp; Industrial Solutions for a Sustainable Future.
+            {data.description}
           </p>
 
           <span className="mt-5 block h-[3px] w-20 rounded-full bg-brand-500 sm:mt-6 sm:w-24" />
 
           <div className="mt-6 flex flex-wrap gap-3 sm:mt-8">
-            {socialLinks.map((s) => (
+            {data.socials.map((s) => (
               <a
-                key={s.name}
+                key={s.id}
                 href={s.href}
-                aria-label={s.name}
+                aria-label={s.label}
                 className="grid h-10 w-10 place-items-center rounded-full border border-white/40 text-white transition-all duration-300 hover:-translate-y-1 hover:border-brand-500 hover:bg-brand-500 hover:shadow-lg hover:shadow-brand-500/40 sm:h-12 sm:w-12"
               >
                 <G name={s.icon} className="h-4 w-4 sm:h-5 sm:w-5" />
@@ -136,11 +132,11 @@ export default function Footer() {
           delay={100}
           className="group/col min-w-0 lg:border-l lg:border-white/10 lg:px-7 xl:px-10"
         >
-          <Heading>Quick Links</Heading>
+          <Heading>{data.quickLinks.title}</Heading>
 
           <ul className="mt-6 space-y-3 text-sm sm:mt-8 sm:space-y-3.5 sm:text-base xl:text-lg">
-            {footerLinks.map((l) => (
-              <li key={l.href}>
+            {data.quickLinks.links.map((l) => (
+              <li key={l.id}>
                 <a
                   href={l.href}
                   className="group flex items-center gap-2 transition-colors hover:text-brand-400 sm:gap-4"
@@ -160,13 +156,13 @@ export default function Footer() {
           delay={200}
           className="group/col min-w-0 lg:border-l lg:border-white/10 lg:px-7 xl:px-10"
         >
-          <Heading>Our Services</Heading>
+          <Heading>{data.services.title}</Heading>
 
           <ul className="mt-6 space-y-3 text-sm sm:mt-8 sm:space-y-4 sm:text-base xl:text-lg">
-            {footerServices.map((s) => (
-              <li key={s.label}>
+            {data.services.items.map((s) => (
+              <li key={s.id}>
                 <a
-                  href="#about"
+                  href={s.href}
                   className="group flex items-center gap-2 transition-colors hover:text-brand-400 sm:gap-4"
                 >
                   <span className="shrink-0 text-brand-500 transition-transform duration-300 group-hover:scale-125">
@@ -185,32 +181,32 @@ export default function Footer() {
           delay={300}
           className="group/col min-w-0 lg:border-l lg:border-white/10 lg:pl-7 xl:pl-10"
         >
-          <Heading>Contact Us</Heading>
+          <Heading>{data.contact.title}</Heading>
 
           <ul className="mt-6 space-y-4 text-sm sm:mt-8 sm:text-base xl:text-lg">
             <li>
               <a
-                href="tel:+1000000"
+                href={data.contact.phone.href}
                 className="flex items-start gap-2 break-words hover:text-brand-400 sm:gap-4"
               >
                 <G name="phone" className="mt-0.5 h-5 w-5 shrink-0 text-brand-500 sm:h-7 sm:w-7" />
-                <span>+1 000000</span>
+                <span>{data.contact.phone.label}</span>
               </a>
             </li>
 
             <li>
               <a
-                href="mailto:info@xyz.com"
+                href={data.contact.email.href}
                 className="flex items-start gap-2 break-all hover:text-brand-400 sm:gap-4"
               >
                 <G name="mail" className="mt-0.5 h-5 w-5 shrink-0 text-brand-500 sm:h-7 sm:w-7" />
-                <span>info@xyz.com</span>
+                <span>{data.contact.email.label}</span>
               </a>
             </li>
 
             <li className="flex items-start gap-2 sm:gap-4">
               <G name="pin" className="mt-0.5 h-5 w-5 shrink-0 text-brand-500 sm:h-7 sm:w-7" />
-              <span>Main Street, USA</span>
+              <span>{data.contact.address.label}</span>
             </li>
           </ul>
         </Reveal>
@@ -220,19 +216,20 @@ export default function Footer() {
       <div className="border-t border-white/15 bg-[#06122b]/80">
         <div className="mx-auto flex max-w-[88rem] flex-col items-center gap-4 px-4 py-5 text-center text-xs sm:px-6 sm:text-sm lg:flex-row lg:justify-between lg:px-8 lg:py-6 lg:text-left lg:text-[15px]">
 
-          <p>© 2026 Industrix. All rights reserved. Powered by Lestow.</p>
+          <p>{data.copyright}</p>
 
           <nav className="hidden md:flex flex-wrap items-center justify-center gap-2 sm:gap-4 lg:gap-7">
-            <a href="#" className="hover:text-brand-400">Privacy Policy</a>
-            <span className="text-white/40">|</span>
-            <a href="#" className="hover:text-brand-400">Terms &amp; Conditions</a>
-            <span className="text-white/40">|</span>
-            <a href="#" className="hover:text-brand-400">Sitemap</a>
+            {data.legalLinks.map((l, i) => (
+              <span key={l.id} className="contents">
+                {i > 0 && <span className="text-white/40">|</span>}
+                <a href={l.href} className="hover:text-brand-400">{l.label}</a>
+              </span>
+            ))}
           </nav>
 
           {/* <p className="flex items-center gap-3 italic sm:gap-6">
             <span className="hidden h-px w-16 bg-brand-500 sm:block lg:w-28" />
-            Engineering a Sustainable Tomorrow
+            {data.slogan}
           </p> */}
 
         </div>

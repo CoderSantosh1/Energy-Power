@@ -1,0 +1,307 @@
+{
+  "IndustrixSolutions": {
+    "templateComponents": [
+      "template-1"
+    ],
+    "sections": {
+      "Brand": {
+        "variants": {
+          "IndustrixBrand1": {
+            "name": "Industrix",
+            "tagline": "Industrial Solutions",
+            "logo": {
+              "src": "/images/logo-mark.svg",
+              "alt": "Industrix logo"
+            },
+            "siteTitle": "Industrix | Industrial Solutions — Powering A Brighter Tomorrow",
+            "siteDescription": "Innovative energy and industrial solutions for a sustainable future: power plants, solar, wind, substations, oil & gas and maintenance."
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "IndustrixHeader1": {
+            "logo": {
+              "src": "/images/logo-mark.svg",
+              "alt": "Industrix logo"
+            },
+            "navItems": [
+              { "id": "1", "label": "Home", "href": "#home" },
+              { "id": "2", "label": "About", "href": "#about" },
+              { "id": "3", "label": "Gallery", "href": "#gallery" },
+              { "id": "4", "label": "Projects", "href": "#projects" },
+              { "id": "5", "label": "Testimonial", "href": "#testimonial" },
+              { "id": "6", "label": "FAQ", "href": "#faq" }
+            ],
+            "cta": {
+              "label": "Get a Quote",
+              "href": "#contact"
+            }
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "IndustrixBanner1": {
+            "image": {
+              "src": "/images/hero-power-plant.svg",
+              "alt": "Power plant and transmission towers at sunset"
+            },
+            "titleLine1": "Powering",
+            "titleHighlight": "A Brighter",
+            "titleSuffix": "Tomorrow",
+            "description": "Innovative Energy & Industrial Solutions for a Sustainable Future.",
+            "primaryButton": {
+              "label": "Get a Quote",
+              "href": "#contact"
+            },
+            "secondaryButton": {
+              "label": "Our Projects",
+              "href": "#projects"
+            }
+          }
+        }
+      },
+      "Stats": {
+        "variants": {
+          "IndustrixStats1": {
+            "stats": [
+              { "id": "1", "value": 25, "suffix": "+", "label": "Years of Experience" },
+              { "id": "2", "value": 850, "suffix": "+", "label": "Projects Delivered" },
+              { "id": "3", "value": 12, "suffix": " GW", "label": "Power Capacity Built" },
+              { "id": "4", "value": 40, "suffix": "+", "label": "Countries Served" }
+            ],
+            "marqueeItems": [
+              "Power Plants",
+              "Solar Farms",
+              "Wind Energy",
+              "Substations",
+              "Oil & Gas",
+              "Hydro Power",
+              "Automation",
+              "Green Hydrogen"
+            ]
+          }
+        }
+      },
+      "AboutSection": {
+        "variants": {
+          "IndustrixAbout1": {
+            "image": {
+              "src": "/images/about-engineer.svg",
+              "alt": "Engineer reviewing plant data"
+            },
+            "experience": {
+              "icon": "bolt",
+              "number": "25+ Years",
+              "label": "of engineering excellence"
+            },
+            "badge": "About Industrix",
+            "titlePrefix": "Engineering the energy of",
+            "titleHighlight": "tomorrow",
+            "titleSuffix": ", today.",
+            "description": "For over two decades Industrix has designed, built and maintained the infrastructure that keeps industries running — from gigawatt-scale power plants to smart solar farms and high-voltage grids.",
+            "points": [
+              { "id": "1", "label": "ISO 9001 & 45001 certified" },
+              { "id": "2", "label": "1,200+ skilled engineers" },
+              { "id": "3", "label": "24/7 remote monitoring" },
+              { "id": "4", "label": "End-to-end EPC delivery" }
+            ],
+            "button": {
+              "label": "Learn More",
+              "href": "#contact"
+            }
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "IndustrixServices1": {
+            "badge": "What we do",
+            "titlePrefix": "Our Core",
+            "titleHighlight": "Services",
+            "description": "Complete energy and industrial solutions under one roof.",
+            "readMoreLabel": "Read more",
+            "services": [
+              { "id": "1", "icon": "bolt", "title": "Power Generation", "text": "Thermal, combined-cycle and nuclear-ready plant engineering from concept to commissioning." },
+              { "id": "2", "icon": "sun", "title": "Solar Energy", "text": "Utility-scale and rooftop PV farms with smart tracking and storage integration." },
+              { "id": "3", "icon": "wind", "title": "Wind Power", "text": "Onshore wind farm design, turbine installation and long-term O&M programs." },
+              { "id": "4", "icon": "factory", "title": "Oil & Gas", "text": "Refinery upgrades, pipelines and process automation built for safety and uptime." },
+              { "id": "5", "icon": "tower", "title": "Transmission", "text": "High-voltage substations and grid lines that move power reliably across regions." },
+              { "id": "6", "icon": "wrench", "title": "Maintenance", "text": "Predictive maintenance powered by IoT sensors and 24/7 remote monitoring." }
+            ]
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "IndustrixGallery1": {
+            "badge": "Gallery",
+            "titlePrefix": "Our Work in",
+            "titleHighlight": "Action",
+            "description": "A look inside the plants, farms and grids we have engineered.",
+            "categories": ["All", "Renewable", "Power", "Oil & Gas"],
+            "items": [
+              { "id": "1", "src": "/images/hero-power-plant.svg", "title": "Combined-Cycle Plant", "category": "Power" },
+              { "id": "2", "src": "/images/gallery-solar-farm.svg", "title": "Solar Farm", "category": "Renewable" },
+              { "id": "3", "src": "/images/gallery-wind-farm.svg", "title": "Wind Farm", "category": "Renewable" },
+              { "id": "4", "src": "/images/gallery-substation.svg", "title": "HV Substation", "category": "Power" },
+              { "id": "5", "src": "/images/gallery-refinery.svg", "title": "Refinery Complex", "category": "Oil & Gas" },
+              { "id": "6", "src": "/images/gallery-hydro-dam.svg", "title": "Hydro Dam", "category": "Renewable" },
+              { "id": "7", "src": "/images/gallery-pipeline.svg", "title": "Gas Pipeline", "category": "Oil & Gas" }
+            ]
+          }
+        }
+      },
+      "Projects": {
+        "variants": {
+          "IndustrixProjects1": {
+            "badge": "Projects",
+            "titlePrefix": "Featured",
+            "titleHighlight": "Projects",
+            "description": "Landmark energy projects delivered safely, on time and on budget.",
+            "progressLabel": "Progress",
+            "projects": [
+              { "id": "1", "image": "/images/gallery-solar-farm.svg", "title": "Sunvalley 500 MW Solar Park", "location": "Rajasthan, India", "capacity": "500 MW", "progress": 100, "status": "Completed" },
+              { "id": "2", "image": "/images/gallery-wind-farm.svg", "title": "Coastal Breeze Wind Farm", "location": "Gujarat, India", "capacity": "320 MW", "progress": 82, "status": "In Progress" },
+              { "id": "3", "image": "/images/gallery-substation.svg", "title": "Northgrid 400 kV Substation", "location": "Punjab, India", "capacity": "400 kV", "progress": 64, "status": "In Progress" },
+              { "id": "4", "image": "/images/gallery-hydro-dam.svg", "title": "Bluewater Hydro Upgrade", "location": "Uttarakhand, India", "capacity": "240 MW", "progress": 100, "status": "Completed" }
+            ]
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "IndustrixTestimonial1": {
+            "images": {
+              "background": "/images/testimonial-refinery-bg.svg",
+              "skyline": "/images/testimonial-skyline.svg",
+              "wave": "/images/testimonial-wave.svg"
+            },
+            "badge": "Testimonials",
+            "titlePrefix": "What Our",
+            "titleHighlight": "Clients",
+            "titleSuffix": "Say",
+            "description": "Trusted by industries worldwide for our commitment to quality, safety and innovation.",
+            "testimonials": [
+              { "id": "1", "name": "Michael Brown", "role": "Operations Head, ABC Energy", "text": "Excellent service and professional team. Their industrial solutions helped us improve efficiency.", "avatar": "/images/client-michael.svg", "rating": 5 },
+              { "id": "2", "name": "Sarah Johnson", "role": "Project Manager, Global Power Ltd.", "text": "A reliable partner for our industrial projects. Quality, timely delivery and great support.", "avatar": "/images/client-sarah.svg", "rating": 5 },
+              { "id": "3", "name": "David Wilson", "role": "CEO, Industrial Corp", "text": "Their expertise in energy and industrial solutions is truly impressive. Highly recommended!", "avatar": "/images/client-david.svg", "rating": 5 },
+              { "id": "4", "name": "Ananya Rao", "role": "Head of Operations, GridCo", "text": "Flawless substation commissioning. Their safety culture set a new benchmark for our vendors.", "avatar": "/images/client-ananya.svg", "rating": 5 },
+              { "id": "5", "name": "Rajesh Mehta", "role": "COO, Sunvalley Energy", "text": "They delivered our 500 MW solar park two months early. A world-class, responsive team.", "avatar": "/images/client-rajesh.svg", "rating": 5 }
+            ]
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "IndustrixFaq1": {
+            "badge": "FAQ",
+            "titlePrefix": "Frequently Asked",
+            "titleHighlight": "Questions",
+            "image": {
+              "src": "/images/gallery-wind-farm.svg",
+              "alt": "Wind turbines at sunset"
+            },
+            "helpCard": {
+              "title": "Still have questions?",
+              "linkLabel": "Talk to an engineer",
+              "href": "#contact"
+            },
+            "faqs": [
+              { "id": "1", "question": "What industries does Industrix serve?", "answer": "We work across power generation, renewables (solar, wind, hydro), transmission & distribution, and oil & gas, for utilities, IPPs and industrial clients." },
+              { "id": "2", "question": "Do you handle projects end-to-end?", "answer": "Yes. We offer full EPC — feasibility, design, procurement, construction, commissioning — plus long-term operations and maintenance." },
+              { "id": "3", "question": "How do you ensure safety on site?", "answer": "Every site runs an ISO 45001 certified safety system with daily toolbox talks, permit-to-work controls and real-time incident reporting." },
+              { "id": "4", "question": "How long does a typical project take?", "answer": "A rooftop solar project can take weeks, while a utility-scale plant typically runs 12–30 months depending on size and permitting." },
+              { "id": "5", "question": "How do I get a quote?", "answer": "Click “Get a Quote”, share your requirements, and our engineering team will reply with a scoped proposal within 48 hours." }
+            ]
+          }
+        }
+      },
+      "ContactSection": {
+        "variants": {
+          "IndustrixContact1": {
+            "backgroundImage": "/images/gallery-refinery.svg",
+            "badge": "Get a Quote",
+            "titlePrefix": "Let's power your",
+            "titleHighlight": "next project",
+            "description": "Tell us what you're building. Our engineers reply with a scoped proposal within 48 hours.",
+            "contactInfo": [
+              { "id": "1", "icon": "phone", "label": "+1 000000", "href": "tel:+1000000" },
+              { "id": "2", "icon": "mail", "label": "info@xyz.com", "href": "mailto:info@xyz.com" },
+              { "id": "3", "icon": "pin", "label": "123 Main Street, Apt 5B, USA", "href": "" }
+            ],
+            "form": {
+              "namePlaceholder": "Full name",
+              "emailPlaceholder": "Email address",
+              "phonePlaceholder": "Phone",
+              "servicePlaceholder": "Select service",
+              "serviceOptions": ["Power Generation", "Solar Energy", "Wind Power", "Oil & Gas", "Transmission", "Maintenance"],
+              "messagePlaceholder": "Project details",
+              "submitLabel": "Send Request",
+              "successMessage": "Thanks! We'll get back to you within 48 hours."
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "IndustrixFooter1": {
+            "logo": {
+              "src": "/images/logo-mark.svg",
+              "alt": "Industrix logo"
+            },
+            "images": {
+              "refinery": "/images/footer-refinery.svg",
+              "waves": "/images/footer-waves.svg"
+            },
+            "description": "Innovative Energy & Industrial Solutions for a Sustainable Future.",
+            "socials": [
+              { "id": "1", "label": "LinkedIn", "icon": "linkedin", "href": "https://www.linkedin.com" },
+              { "id": "2", "label": "YouTube", "icon": "youtube", "href": "https://www.youtube.com" },
+              { "id": "3", "label": "X", "icon": "x", "href": "https://www.x.com" },
+              { "id": "4", "label": "Facebook", "icon": "facebook", "href": "https://www.facebook.com" },
+              { "id": "5", "label": "Instagram", "icon": "instagram", "href": "https://www.instagram.com" }
+            ],
+            "quickLinks": {
+              "title": "Quick Links",
+              "links": [
+                { "id": "1", "label": "Home", "href": "#home" },
+                { "id": "2", "label": "About", "href": "#about" },
+                { "id": "3", "label": "Gallery", "href": "#gallery" },
+                { "id": "4", "label": "Projects", "href": "#projects" },
+                { "id": "5", "label": "Testimonial", "href": "#testimonial" },
+                { "id": "6", "label": "FAQ", "href": "#faq" },
+                { "id": "7", "label": "Contact", "href": "#contact" }
+              ]
+            },
+            "services": {
+              "title": "Our Services",
+              "items": [
+                { "id": "1", "icon": "bolt", "label": "Energy & Power", "href": "#about" },
+                { "id": "2", "icon": "drop", "label": "Oil & Gas", "href": "#about" },
+                { "id": "3", "icon": "flask", "label": "Chemical", "href": "#about" },
+                { "id": "4", "icon": "industry", "label": "Industrial Solutions", "href": "#about" },
+                { "id": "5", "icon": "car", "label": "Automobile", "href": "#about" },
+                { "id": "6", "icon": "wrench", "label": "Maintenance & Support", "href": "#about" }
+              ]
+            },
+            "contact": {
+              "title": "Contact Us",
+              "phone": { "label": "+1 000000", "href": "tel:+1000000" },
+              "email": { "label": "info@xyz.com", "href": "mailto:info@xyz.com" },
+              "address": { "label": "Main Street, USA" }
+            },
+            "copyright": "© 2026 Industrix. All rights reserved. Powered by Lestow.",
+            "legalLinks": [
+              { "id": "1", "label": "Privacy Policy", "href": "#" },
+              { "id": "2", "label": "Terms & Conditions", "href": "#" },
+              { "id": "3", "label": "Sitemap", "href": "#" }
+            ],
+            "slogan": "Engineering a Sustainable Tomorrow"
+          }
+        }
+      }
+    }
+  }
+}

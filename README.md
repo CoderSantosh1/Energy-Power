@@ -17,7 +17,8 @@ app/
   page.tsx          puts every section together in order
   globals.css       theme colours, animation keyframes, .reveal scroll animation
 components/         one file per section, plus shared helpers
-data/site.ts        all text content and image paths
+data/industrix.json all text content and image paths (sections -> variants)
+data/index.ts       typed `site` object + Industrix*Data types (typeof the JSON)
 public/images/      every image (all local, nothing remote)
 ```
 
@@ -67,7 +68,7 @@ Every image is a local SVG that animates on its own: the CSS animation lives ins
 | `wave-divider.svg` | Spare section divider | — |
 | `design-reference.webp` | Not used on the page (the original design screenshot, kept for reference) | — |
 
-To use real photos instead, put `.jpg`/`.webp` files in `public/images` and change the paths in `data/site.ts`.
+To use real photos instead, put `.jpg`/`.webp` files in `public/images` and change the paths in `data/industrix.json`.
 
 ## Animation utilities (in `app/globals.css`)
 

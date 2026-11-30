@@ -2,15 +2,17 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { gallery, galleryCategories } from "@/data/site";
+import { site, type IndustrixGalleryData } from "@/data/index";
 import Icon from "./Icon";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
 
+const data: IndustrixGalleryData = site.gallery;
+
 export default function Gallery() {
-  const [filter, setFilter] = useState<(typeof galleryCategories)[number]>("All");
+  const [filter, setFilter] = useState(data.categories[0]);
   const [lightbox, setLightbox] = useState<number | null>(null);
-  const items = gallery.filter((g) => filter === "All" || g.category === filter);
+  const items = data.items.filter((g) => filter === data.categories[0] || g.category === filter);
   const next = () => setLightbox((i) => (i === null ? i : (i + 1) % items.length));
   const prev = () => setLightbox((i) => (i === null ? i : (i - 1 + items.length) % items.length));
 
@@ -28,12 +30,12 @@ export default function Gallery() {
   return (
     <section id="gallery" className="bg-slate-50 py-24">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
-        <SectionHeading eyebrow="Gallery" title="Our Work in" highlight="Action" text="A look inside the plants, farms and grids we have engineered." />
+        <SectionHeading eyebrow={data.badge} title={data.titlePrefix} highlight={data.titleHighlight} text={data.description} />
 
         <div className="grid auto-rows-[220px] gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {items.map((g, i) => (
             <button
-              key={g.src + filter}
+              key={g.id + filter}
               onClick={() => setLightbox(i)}
               style={{ animationDelay: `${i * 80}ms` }}
               className={`group relative animate-fade-up overflow-hidden rounded-3xl text-left ${i === 0 ? "sm:col-span-2 sm:row-span-2" : ""}`}
@@ -44,9 +46,9 @@ export default function Gallery() {
                 <span className="text-xs font-bold tracking-widest text-brand-400 uppercase">{g.category}</span>
                 <h3 className="font-display text-xl font-bold text-white">{g.title}</h3>
               </div>
-              <span className="absolute right-5 top-5 grid h-11 w-11 scale-0 place-items-center rounded-full bg-brand-500 text-white transition-transform duration-500 group-hover:scale-100">
+              {/* <span className="absolute right-5 top-5 grid h-11 w-11 scale-0 place-items-center rounded-full bg-brand-500 text-white transition-transform duration-500 group-hover:scale-100">
                 <Icon name="plus" className="h-5 w-5" />
-              </span>
+              </span> */}
             </button>
           ))}
         </div>
