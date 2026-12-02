@@ -28,7 +28,7 @@ export default function Gallery() {
   }, [lightbox, items.length]);
 
   return (
-    <section id="gallery" className="bg-slate-50 py-24">
+    <section id="gallery" className="bg-slate-50 py-16 md:py-20">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <SectionHeading eyebrow={data.badge} title={data.titlePrefix} highlight={data.titleHighlight} text={data.description} />
 

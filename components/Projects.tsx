@@ -7,7 +7,7 @@ import SectionHeading from "./SectionHeading";
 export default function Projects() {
   const data: IndustrixProjectsData = site.projects;
   return (
-    <section id="projects" className="relative overflow-hidden bg-navy-900 py-24">
+    <section id="projects" className="relative overflow-hidden bg-navy-900 py-16 md:py-20">
       <div className="pointer-events-none absolute -right-40 -top-40 h-[30rem] w-[30rem] rounded-full bg-brand-500/10 blur-3xl" />
       <div className="pointer-events-none absolute -bottom-40 -left-40 h-[30rem] w-[30rem] rounded-full bg-blue-500/20 blur-3xl" />
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">

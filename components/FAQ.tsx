@@ -12,7 +12,7 @@ export default function FAQ() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="bg-slate-50 py-24">
+    <section id="faq" className="bg-slate-50 py-16 md:py-20">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <SectionHeading eyebrow={data.badge} title={data.titlePrefix} highlight={data.titleHighlight} />
         <div className="grid items-start gap-12 lg:grid-cols-5">

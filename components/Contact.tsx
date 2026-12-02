@@ -19,7 +19,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative isolate overflow-hidden py-24">
+    <section id="contact" className="relative isolate overflow-hidden py-16 md:py-20">
       <Image src={data.backgroundImage} alt="" fill className="-z-20 object-cover" />
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy-950 via-navy-900/95 to-navy-900/70" />
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:px-8">
@@ -31,7 +31,19 @@ export default function Contact() {
           <p className="mt-5 max-w-md text-lg text-blue-100/80">{data.description}</p>
           <ul className="mt-8 space-y-4 text-white">
             {data.contactInfo.map((c) => (
-              <li key={c.id} className="flex items-center gap-4"><span className="grid h-12 w-12 place-items-center rounded-xl bg-white/10 text-brand-400"><Icon name={c.icon} className="h-5 w-5" /></span>{c.label}</li>
+              <li key={c.id}>
+                {c.href ? (
+                  <a href={c.href} className="group inline-flex items-center gap-4 transition-colors hover:text-brand-400">
+                    <span className="grid h-12 w-12 place-items-center rounded-xl bg-white/10 text-brand-400 transition group-hover:bg-brand-500 group-hover:text-white"><Icon name={c.icon} className="h-5 w-5" /></span>
+                    {c.label}
+                  </a>
+                ) : (
+                  <span className="inline-flex items-center gap-4">
+                    <span className="grid h-12 w-12 place-items-center rounded-xl bg-white/10 text-brand-400"><Icon name={c.icon} className="h-5 w-5" /></span>
+                    {c.label}
+                  </span>
+                )}
+              </li>
             ))}
           </ul>
         </Reveal>

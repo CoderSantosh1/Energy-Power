@@ -14,7 +14,7 @@ export default function SectionHeading({
   light?: boolean;
 }) {
   return (
-    <Reveal className="mx-auto mb-14 max-w-2xl text-center">
+    <Reveal className="mx-auto mb-10 max-w-2xl text-center">
       <span className="inline-flex items-center gap-2 rounded-full bg-brand-500/10 px-4 py-1.5 text-xs font-bold tracking-[0.2em] text-brand-600 uppercase">
         <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-brand-500" />
         {eyebrow}

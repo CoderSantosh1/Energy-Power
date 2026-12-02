@@ -28,6 +28,7 @@
             "navItems": [
               { "id": "1", "label": "Home", "href": "#home" },
               { "id": "2", "label": "About", "href": "#about" },
+              { "id": "7", "label": "Services", "href": "#services" },
               { "id": "3", "label": "Gallery", "href": "#gallery" },
               { "id": "4", "label": "Projects", "href": "#projects" },
               { "id": "5", "label": "Testimonial", "href": "#testimonial" },
@@ -122,6 +123,7 @@
             "titleHighlight": "Services",
             "description": "Complete energy and industrial solutions under one roof.",
             "readMoreLabel": "Read more",
+            "readMoreHref": "#contact",
             "services": [
               { "id": "1", "icon": "bolt", "title": "Power Generation", "text": "Thermal, combined-cycle and nuclear-ready plant engineering from concept to commissioning." },
               { "id": "2", "icon": "sun", "title": "Solar Energy", "text": "Utility-scale and rooftop PV farms with smart tracking and storage integration." },
@@ -145,10 +147,12 @@
               { "id": "1", "src": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=2000&q=80", "title": "Power Transmission", "category": "Power" },
               { "id": "2", "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80", "title": "Solar Farm", "category": "Renewable" },
               { "id": "3", "src": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1600&q=80", "title": "Wind Farm", "category": "Renewable" },
-              { "id": "4", "src": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1600&q=80", "title": "HV Substation", "category": "Power" },
+              { "id": "4", "src": "https://images.unsplash.com/photo-1509390144018-eeaf65052242?auto=format&fit=crop&w=1600&q=80", "title": "HV Substation", "category": "Power" },
               { "id": "5", "src": "https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?auto=format&fit=crop&w=1600&q=80", "title": "Refinery Complex", "category": "Oil & Gas" },
               { "id": "6", "src": "https://images.unsplash.com/photo-1548337138-e87d889cc369?auto=format&fit=crop&w=1600&q=80", "title": "Offshore Wind", "category": "Renewable" },
-              { "id": "7", "src": "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1600&q=80", "title": "Process Plant", "category": "Oil & Gas" }
+              { "id": "7", "src": "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1600&q=80", "title": "Process Plant", "category": "Oil & Gas" },
+              { "id": "8", "src": "https://images.unsplash.com/photo-1606050309588-741702cceb9b?auto=format&fit=crop&w=1600&q=80", "title": "Hydro Dam", "category": "Renewable" },
+              { "id": "9", "src": "https://images.unsplash.com/photo-1780511441403-aad2023eaf53?auto=format&fit=crop&w=1600&q=80", "title": "Gas Pipeline", "category": "Oil & Gas" }
             ]
           }
         }
@@ -164,8 +168,8 @@
             "projects": [
               { "id": "1", "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80", "title": "Sunvalley 500 MW Solar Park", "location": "23 Main Street, USA", "capacity": "500 MW", "progress": 100, "status": "Completed" },
               { "id": "2", "image": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1600&q=80", "title": "Coastal Breeze Wind Farm", "location": "124 Bellay, USA", "capacity": "320 MW", "progress": 82, "status": "In Progress" },
-              { "id": "3", "image": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1600&q=80", "title": "Northgrid 400 kV Substation", "location": "42 Tower, USA", "capacity": "400 kV", "progress": 64, "status": "In Progress" },
-              { "id": "4", "image": "https://images.unsplash.com/photo-1626885930974-4b69aa21bbf9?auto=format&fit=crop&w=1600&q=80", "title": "Bluewater Hydro Upgrade", "location": "Bluewater, USA", "capacity": "240 MW", "progress": 100, "status": "Completed" }
+              { "id": "3", "image": "https://images.unsplash.com/photo-1509390144018-eeaf65052242?auto=format&fit=crop&w=1600&q=80", "title": "Northgrid 400 kV Substation", "location": "42 Tower, USA", "capacity": "400 kV", "progress": 64, "status": "In Progress" },
+              { "id": "4", "image": "https://images.unsplash.com/photo-1606050309588-741702cceb9b?auto=format&fit=crop&w=1600&q=80", "title": "Bluewater Hydro Upgrade", "location": "Bluewater, USA", "capacity": "240 MW", "progress": 100, "status": "Completed" }
             ]
           }
         }
@@ -268,6 +272,7 @@
               "links": [
                 { "id": "1", "label": "Home", "href": "#home" },
                 { "id": "2", "label": "About", "href": "#about" },
+                { "id": "8", "label": "Services", "href": "#services" },
                 { "id": "3", "label": "Gallery", "href": "#gallery" },
                 { "id": "4", "label": "Projects", "href": "#projects" },
                 { "id": "5", "label": "Testimonial", "href": "#testimonial" },
@@ -278,12 +283,12 @@
             "services": {
               "title": "Our Services",
               "items": [
-                { "id": "1", "icon": "bolt", "label": "Energy & Power", "href": "#about" },
-                { "id": "2", "icon": "drop", "label": "Oil & Gas", "href": "#about" },
-                { "id": "3", "icon": "flask", "label": "Chemical", "href": "#about" },
-                { "id": "4", "icon": "industry", "label": "Industrial Solutions", "href": "#about" },
-                { "id": "5", "icon": "car", "label": "Automobile", "href": "#about" },
-                { "id": "6", "icon": "wrench", "label": "Maintenance & Support", "href": "#about" }
+                { "id": "1", "icon": "bolt", "label": "Energy & Power", "href": "#services" },
+                { "id": "2", "icon": "drop", "label": "Oil & Gas", "href": "#services" },
+                { "id": "3", "icon": "flask", "label": "Chemical", "href": "#services" },
+                { "id": "4", "icon": "industry", "label": "Industrial Solutions", "href": "#services" },
+                { "id": "5", "icon": "car", "label": "Automobile", "href": "#services" },
+                { "id": "6", "icon": "wrench", "label": "Maintenance & Support", "href": "#services" }
               ]
             },
             "contact": {
@@ -292,7 +297,8 @@
               "email": { "label": "info@xyz.com", "href": "mailto:info@xyz.com" },
               "address": { "label": "Main Street, USA" }
             },
-            "copyright": "© 2026 Industrix. All rights reserved. Powered by Lestow.",
+            "copyright": "© 2026 Industrix. All rights reserved. Powered by",
+            "poweredBy": { "label": "Lestow", "href": "https://lestow.com" },
             "legalLinks": [
               { "id": "1", "label": "Privacy Policy", "href": "#" },
               { "id": "2", "label": "Terms & Conditions", "href": "#" },

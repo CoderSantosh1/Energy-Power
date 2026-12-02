@@ -216,7 +216,13 @@ export default function Footer() {
       <div className="border-t border-white/15 bg-[#06122b]/80">
         <div className="mx-auto flex max-w-7xl flex-col items-center gap-3 px-4 py-4 text-center text-xs sm:px-6 sm:text-sm lg:flex-row lg:justify-between lg:px-8 lg:text-left">
 
-          <p>{data.copyright}</p>
+          <p>
+            {data.copyright}{" "}
+            <a href={data.poweredBy.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-white underline-offset-4 transition-colors hover:text-brand-400 hover:underline">
+              {data.poweredBy.label}
+            </a>
+            .
+          </p>
 
           <nav className="hidden md:flex flex-wrap items-center justify-center gap-2 sm:gap-4">
             {data.legalLinks.map((l, i) => (

@@ -17,14 +17,14 @@ export default function Hero() {
       <div className="pointer-events-none absolute -left-32 top-0 -z-10 h-full w-[38rem] -skew-x-12 bg-gradient-to-b from-blue-500/20 to-transparent" />
       <div className="pointer-events-none absolute right-10 top-0 -z-10 h-full w-px rotate-[25deg] bg-gradient-to-b from-white/0 via-white/40 to-white/0" />
 
-      <div className="mx-auto w-full max-w-7xl px-5 pb-40 pt-32 lg:px-8">
+      <div className="mx-auto w-full max-w-7xl px-5 pb-32 pt-28 lg:px-8">
         <div className="max-w-5xl">
-          <h1 className="font-display text-5xl leading-[1.05] font-black italic text-white sm:text-6xl lg:text-7xl lg:whitespace-nowrap xl:text-[4.75rem]">
+          <h1 className="font-display text-5xl font-black italic leading-[1.32] text-white sm:text-6xl sm:leading-[1.1] lg:text-7xl lg:whitespace-nowrap xl:text-[4.75rem]">
             <span className="block animate-slide-left">{data.titleLine1}</span>
             <span className="block animate-slide-left [animation-delay:200ms]">
-              <span className="relative inline-block bg-gradient-to-r from-brand-400 to-brand-600 bg-clip-text pr-2 text-transparent">
+              <span className="relative -ml-[0.12em] inline-block bg-gradient-to-r from-brand-400 to-brand-600 bg-clip-text pr-[0.18em] pb-[0.14em] pl-[0.12em] -mb-[0.14em] text-transparent">
                 {data.titleHighlight}
-                <span className="absolute -bottom-2 left-0 h-1 w-24 origin-left animate-underline rounded-full bg-brand-500" />
+                <span className="absolute bottom-[0.02em] left-[0.12em] h-[3px] w-20 sm:h-1 sm:w-24 origin-left animate-underline rounded-full bg-brand-500" />
               </span>{" "}
               {data.titleSuffix}
             </span>

@@ -8,7 +8,8 @@ export default function About() {
   const data: IndustrixAboutData = site.about;
   const svc: IndustrixServicesData = site.services;
   return (
-    <section id="about" className="relative overflow-hidden py-24">
+    <>
+    <section id="about" className="relative overflow-hidden pt-16 pb-12 md:pt-20 md:pb-16">
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2 lg:px-8">
         <Reveal from="left" className="relative">
           <div className="absolute -left-6 -top-6 h-40 w-40 rounded-3xl bg-brand-500/15" />
@@ -50,30 +51,33 @@ export default function About() {
           </a>
         </Reveal>
       </div>
+    </section>
 
-      {/* services */}
-      <div className="mx-auto mt-32 max-w-7xl px-5 lg:px-8">
+    {/* services */}
+    <section id="services" className="relative overflow-hidden pt-8 pb-16 md:pb-20">
+      <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <SectionHeading eyebrow={svc.badge} title={svc.titlePrefix} highlight={svc.titleHighlight} text={svc.description} />
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {svc.services.map((s, i) => (
-            <Reveal key={s.id} delay={i * 100}>
-              <div className="group relative h-full overflow-hidden rounded-3xl border border-slate-100 bg-white p-8 shadow-sm transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-navy-900/15">
+            <Reveal key={s.id} delay={i * 100} className="h-full">
+              <a href={svc.readMoreHref} className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-slate-100 bg-white p-8 shadow-sm transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-navy-900/15">
                 <div className="absolute inset-0 -z-0 origin-bottom scale-y-0 bg-gradient-to-br from-navy-900 to-navy-700 transition-transform duration-500 group-hover:scale-y-100" />
-                <div className="relative">
+                <div className="relative flex flex-1 flex-col">
                   <span className="grid h-16 w-16 place-items-center rounded-2xl bg-brand-500/10 text-brand-600 transition-all duration-500 group-hover:rotate-[360deg] group-hover:bg-brand-500 group-hover:text-white">
                     <Icon name={s.icon} className="h-8 w-8" />
                   </span>
                   <h3 className="mt-6 font-display text-xl font-bold text-navy-900 transition-colors group-hover:text-white">{s.title}</h3>
                   <p className="mt-3 text-slate-500 transition-colors group-hover:text-blue-100/80">{s.text}</p>
-                  <span className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-brand-600 group-hover:text-brand-400">
+                  <span className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-bold text-brand-600 group-hover:text-brand-400">
                     {svc.readMoreLabel} <Icon name="arrow" className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </span>
                 </div>
-              </div>
+              </a>
             </Reveal>
           ))}
         </div>
       </div>
     </section>
+    </>
   );
 }

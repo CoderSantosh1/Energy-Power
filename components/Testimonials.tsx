@@ -26,7 +26,7 @@ export default function Testimonials() {
   }, [paused]);
 
   return (
-    <section id="testimonial" className="relative isolate overflow-hidden bg-gradient-to-b from-[#eaf1fb] via-[#f4f8fd] to-white pt-16 pb-28 md:pb-32">
+    <section id="testimonial" className="relative isolate overflow-hidden bg-gradient-to-b from-[#eaf1fb] via-[#f4f8fd] to-white pt-14 pb-24 md:pt-16 md:pb-28">
       {/* ---------- background layers (all local images) ---------- */}
       <div
         className="absolute top-0 right-0 -z-10 h-[78%] w-full animate-fade-in md:w-[62%]"
