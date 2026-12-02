@@ -162,10 +162,10 @@
             "description": "Landmark energy projects delivered safely, on time and on budget.",
             "progressLabel": "Progress",
             "projects": [
-              { "id": "1", "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80", "title": "Sunvalley 500 MW Solar Park", "location": "Rajasthan, India", "capacity": "500 MW", "progress": 100, "status": "Completed" },
-              { "id": "2", "image": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1600&q=80", "title": "Coastal Breeze Wind Farm", "location": "Gujarat, India", "capacity": "320 MW", "progress": 82, "status": "In Progress" },
-              { "id": "3", "image": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1600&q=80", "title": "Northgrid 400 kV Substation", "location": "Punjab, India", "capacity": "400 kV", "progress": 64, "status": "In Progress" },
-              { "id": "4", "image": "https://images.unsplash.com/photo-1626885930974-4b69aa21bbf9?auto=format&fit=crop&w=1600&q=80", "title": "Bluewater Hydro Upgrade", "location": "Uttarakhand, India", "capacity": "240 MW", "progress": 100, "status": "Completed" }
+              { "id": "1", "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80", "title": "Sunvalley 500 MW Solar Park", "location": "23 Main Street, USA", "capacity": "500 MW", "progress": 100, "status": "Completed" },
+              { "id": "2", "image": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1600&q=80", "title": "Coastal Breeze Wind Farm", "location": "124 Bellay, USA", "capacity": "320 MW", "progress": 82, "status": "In Progress" },
+              { "id": "3", "image": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1600&q=80", "title": "Northgrid 400 kV Substation", "location": "42 Tower, USA", "capacity": "400 kV", "progress": 64, "status": "In Progress" },
+              { "id": "4", "image": "https://images.unsplash.com/photo-1626885930974-4b69aa21bbf9?auto=format&fit=crop&w=1600&q=80", "title": "Bluewater Hydro Upgrade", "location": "Bluewater, USA", "capacity": "240 MW", "progress": 100, "status": "Completed" }
             ]
           }
         }
