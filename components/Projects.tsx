@@ -16,8 +16,8 @@ export default function Projects() {
           {data.projects.map((p, i) => (
             <Reveal key={p.id} from={i % 2 ? "right" : "left"} delay={i * 100}>
               <article className="group overflow-hidden rounded-3xl bg-white/5 ring-1 ring-white/10 backdrop-blur transition-all duration-500 hover:-translate-y-2 hover:ring-brand-500/60">
-                <div className="relative h-64 overflow-hidden">
-                  <Image src={p.image} alt={p.title} fill className="object-cover transition-transform duration-700 group-hover:scale-110" />
+                <div className="img-reveal relative h-64 overflow-hidden">
+                  <Image src={p.image} alt={p.title} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover transition-transform duration-700 group-hover:scale-110" />
                   <span className={`absolute left-5 top-5 rounded-full px-4 py-1.5 text-xs font-bold ${p.progress === 100 ? "bg-emerald-500 text-white" : "bg-brand-500 text-white"}`}>
                     {p.status}
                   </span>

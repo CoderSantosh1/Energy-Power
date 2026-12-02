@@ -38,9 +38,9 @@ const G = ({
 );
 
 const Heading = ({ children }: { children: string }) => (
-  <h4 className="font-display text-lg font-bold text-white sm:text-xl xl:text-2xl">
+  <h4 className="font-display text-base font-bold text-white sm:text-lg">
     {children}
-    <span className="mt-3 block h-[3px] w-16 origin-left rounded-full bg-brand-500 transition-transform duration-500 group-hover/col:scale-x-125 sm:w-20" />
+    <span className="mt-2 block h-[3px] w-12 origin-left rounded-full bg-brand-500 transition-transform duration-500 group-hover/col:scale-x-125" />
   </h4>
 );
 
@@ -52,7 +52,7 @@ export default function Footer() {
 
       {/* Background */}
       <div
-        className="absolute right-0 top-0 -z-20 h-[62%] w-full lg:w-[72%]"
+        className="absolute right-0 top-0 -z-20 h-full w-full lg:w-[60%]"
         style={{
           maskImage:
             "linear-gradient(to right, transparent 0%, #000 30%), linear-gradient(to bottom, #000 55%, transparent 100%)",
@@ -66,7 +66,7 @@ export default function Footer() {
           src={data.images.refinery}
           alt=""
           fill
-          className="animate-ken-burns object-cover object-bottom"
+          sizes="60vw" className="animate-ken-burns object-cover object-center opacity-40"
         />
       </div>
 
@@ -82,10 +82,10 @@ export default function Footer() {
       {/* Dotted patterns */}
       <div className="pointer-events-none absolute left-2 top-[48%] -z-10 h-28 w-16 bg-[radial-gradient(#ffffff40_1.5px,transparent_1.5px)] [background-size:14px_14px]" />
 
-      <div className="pointer-events-none absolute bottom-28 right-6 -z-10 h-24 w-28 bg-[radial-gradient(#ffffff40_1.5px,transparent_1.5px)] [background-size:14px_14px]" />
+      <div className="pointer-events-none absolute bottom-16 right-6 -z-10 h-24 w-28 bg-[radial-gradient(#ffffff40_1.5px,transparent_1.5px)] [background-size:14px_14px]" />
 
       {/* Main footer columns */}
-      <div className="mx-auto grid max-w-[88rem] grid-cols-2 gap-x-5 gap-y-12 px-4 pb-12 pt-32 sm:gap-x-8 sm:px-6 sm:pt-40 lg:grid-cols-[1.3fr_0.75fr_1.1fr_1.3fr] lg:gap-0 lg:px-8 lg:pb-16 lg:pt-56">
+      <div className="mx-auto grid max-w-7xl grid-cols-2 gap-x-5 gap-y-8 px-4 pb-8 pt-24 sm:gap-x-8 sm:px-6 sm:pt-28 lg:grid-cols-[1.3fr_0.75fr_1.1fr_1.3fr] lg:gap-0 lg:px-8 lg:pb-10 lg:pt-32">
 
         {/* Brand */}
         <Reveal from="left" className="col-span-2 min-w-0 lg:col-span-1 lg:pr-8">
@@ -93,35 +93,35 @@ export default function Footer() {
             <Image
               src={data.logo.src}
               alt={data.logo.alt}
-              width={96}
-              height={96}
-              className="h-14 w-14 shrink-0 transition-transform duration-500 group-hover:rotate-12 sm:h-20 sm:w-20 lg:h-24 lg:w-24"
+              width={56}
+              height={56}
+              className="h-11 w-11 shrink-0 transition-transform duration-500 group-hover:rotate-12 sm:h-12 sm:w-12"
             />
             <span className="min-w-0 leading-tight">
-              <span className="block font-display text-3xl font-extrabold italic text-white sm:text-4xl xl:text-5xl">
+              <span className="block font-display text-2xl font-extrabold italic text-white sm:text-3xl">
                 {brand.name}
               </span>
-              <span className="block text-sm text-blue-50 sm:text-lg lg:text-xl">
+              <span className="block text-xs text-blue-50 sm:text-sm">
                 {brand.tagline}
               </span>
             </span>
           </a>
 
-          <p className="mt-5 max-w-md text-sm leading-relaxed sm:mt-7 sm:text-lg">
+          <p className="mt-4 max-w-xs text-sm leading-relaxed">
             {data.description}
           </p>
 
-          <span className="mt-5 block h-[3px] w-20 rounded-full bg-brand-500 sm:mt-6 sm:w-24" />
+          <span className="mt-4 block h-[3px] w-16 rounded-full bg-brand-500" />
 
-          <div className="mt-6 flex flex-wrap gap-3 sm:mt-8">
+          <div className="mt-5 flex flex-wrap gap-2.5">
             {data.socials.map((s) => (
               <a
                 key={s.id}
                 href={s.href}
                 aria-label={s.label}
-                className="grid h-10 w-10 place-items-center rounded-full border border-white/40 text-white transition-all duration-300 hover:-translate-y-1 hover:border-brand-500 hover:bg-brand-500 hover:shadow-lg hover:shadow-brand-500/40 sm:h-12 sm:w-12"
+                className="grid h-9 w-9 place-items-center rounded-full border border-white/40 text-white transition-all duration-300 hover:-translate-y-1 hover:border-brand-500 hover:bg-brand-500 hover:shadow-lg hover:shadow-brand-500/40"
               >
-                <G name={s.icon} className="h-4 w-4 sm:h-5 sm:w-5" />
+                <G name={s.icon} className="h-4 w-4" />
               </a>
             ))}
           </div>
@@ -130,16 +130,16 @@ export default function Footer() {
         {/* Quick Links */}
         <Reveal
           delay={100}
-          className="group/col min-w-0 lg:border-l lg:border-white/10 lg:px-7 xl:px-10"
+          className="group/col min-w-0 lg:border-l lg:border-white/10 lg:px-6 xl:px-8"
         >
           <Heading>{data.quickLinks.title}</Heading>
 
-          <ul className="mt-6 space-y-3 text-sm sm:mt-8 sm:space-y-3.5 sm:text-base xl:text-lg">
+          <ul className="mt-5 space-y-2.5 text-sm">
             {data.quickLinks.links.map((l) => (
               <li key={l.id}>
                 <a
                   href={l.href}
-                  className="group flex items-center gap-2 transition-colors hover:text-brand-400 sm:gap-4"
+                  className="group flex items-center gap-2 transition-colors hover:text-brand-400 sm:gap-3"
                 >
                   <span className="font-bold text-brand-500 transition-transform group-hover:translate-x-1">
                     &gt;
@@ -154,19 +154,19 @@ export default function Footer() {
         {/* Services */}
         <Reveal
           delay={200}
-          className="group/col min-w-0 lg:border-l lg:border-white/10 lg:px-7 xl:px-10"
+          className="group/col min-w-0 lg:border-l lg:border-white/10 lg:px-6 xl:px-8"
         >
           <Heading>{data.services.title}</Heading>
 
-          <ul className="mt-6 space-y-3 text-sm sm:mt-8 sm:space-y-4 sm:text-base xl:text-lg">
+          <ul className="mt-5 space-y-2.5 text-sm">
             {data.services.items.map((s) => (
               <li key={s.id}>
                 <a
                   href={s.href}
-                  className="group flex items-center gap-2 transition-colors hover:text-brand-400 sm:gap-4"
+                  className="group flex items-center gap-2 transition-colors hover:text-brand-400 sm:gap-3"
                 >
                   <span className="shrink-0 text-brand-500 transition-transform duration-300 group-hover:scale-125">
-                    <G name={s.icon} className="h-5 w-5 sm:h-7 sm:w-7" />
+                    <G name={s.icon} className="h-4 w-4" />
                   </span>
                   <span>{s.label}</span>
                 </a>
@@ -179,17 +179,17 @@ export default function Footer() {
         <Reveal
           from="right"
           delay={300}
-          className="group/col min-w-0 lg:border-l lg:border-white/10 lg:pl-7 xl:pl-10"
+          className="group/col min-w-0 lg:border-l lg:border-white/10 lg:pl-6 xl:pl-8"
         >
           <Heading>{data.contact.title}</Heading>
 
-          <ul className="mt-6 space-y-4 text-sm sm:mt-8 sm:text-base xl:text-lg">
+          <ul className="mt-5 space-y-3 text-sm">
             <li>
               <a
                 href={data.contact.phone.href}
-                className="flex items-start gap-2 break-words hover:text-brand-400 sm:gap-4"
+                className="flex items-start gap-2 break-words hover:text-brand-400 sm:gap-3"
               >
-                <G name="phone" className="mt-0.5 h-5 w-5 shrink-0 text-brand-500 sm:h-7 sm:w-7" />
+                <G name="phone" className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" />
                 <span>{data.contact.phone.label}</span>
               </a>
             </li>
@@ -197,15 +197,15 @@ export default function Footer() {
             <li>
               <a
                 href={data.contact.email.href}
-                className="flex items-start gap-2 break-all hover:text-brand-400 sm:gap-4"
+                className="flex items-start gap-2 break-all hover:text-brand-400 sm:gap-3"
               >
-                <G name="mail" className="mt-0.5 h-5 w-5 shrink-0 text-brand-500 sm:h-7 sm:w-7" />
+                <G name="mail" className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" />
                 <span>{data.contact.email.label}</span>
               </a>
             </li>
 
-            <li className="flex items-start gap-2 sm:gap-4">
-              <G name="pin" className="mt-0.5 h-5 w-5 shrink-0 text-brand-500 sm:h-7 sm:w-7" />
+            <li className="flex items-start gap-2 sm:gap-3">
+              <G name="pin" className="mt-0.5 h-4 w-4 shrink-0 text-brand-500" />
               <span>{data.contact.address.label}</span>
             </li>
           </ul>
@@ -214,11 +214,11 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-white/15 bg-[#06122b]/80">
-        <div className="mx-auto flex max-w-[88rem] flex-col items-center gap-4 px-4 py-5 text-center text-xs sm:px-6 sm:text-sm lg:flex-row lg:justify-between lg:px-8 lg:py-6 lg:text-left lg:text-[15px]">
+        <div className="mx-auto flex max-w-7xl flex-col items-center gap-3 px-4 py-4 text-center text-xs sm:px-6 sm:text-sm lg:flex-row lg:justify-between lg:px-8 lg:text-left">
 
           <p>{data.copyright}</p>
 
-          <nav className="hidden md:flex flex-wrap items-center justify-center gap-2 sm:gap-4 lg:gap-7">
+          <nav className="hidden md:flex flex-wrap items-center justify-center gap-2 sm:gap-4">
             {data.legalLinks.map((l, i) => (
               <span key={l.id} className="contents">
                 {i > 0 && <span className="text-white/40">|</span>}

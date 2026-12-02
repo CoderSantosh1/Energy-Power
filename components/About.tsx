@@ -13,8 +13,8 @@ export default function About() {
         <Reveal from="left" className="relative">
           <div className="absolute -left-6 -top-6 h-40 w-40 rounded-3xl bg-brand-500/15" />
           <div className="absolute -bottom-6 -right-6 h-40 w-40 rounded-full border-[14px] border-navy-900/10" />
-          <div className="relative overflow-hidden rounded-3xl shadow-2xl shadow-navy-900/25">
-            <Image src={data.image.src} alt={data.image.alt} width={800} height={600} className="h-auto w-full" />
+          <div className="img-reveal img-zoom relative aspect-[4/3] overflow-hidden rounded-3xl shadow-2xl shadow-navy-900/25">
+            <Image src={data.image.src} alt={data.image.alt} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
           </div>
           <div className="absolute -bottom-8 left-8 flex animate-float items-center gap-4 rounded-2xl bg-white p-5 shadow-xl">
             <span className="grid h-14 w-14 place-items-center rounded-xl bg-gradient-to-br from-brand-400 to-brand-600 text-white">

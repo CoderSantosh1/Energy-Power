@@ -17,8 +17,8 @@ export default function FAQ() {
         <SectionHeading eyebrow={data.badge} title={data.titlePrefix} highlight={data.titleHighlight} />
         <div className="grid items-start gap-12 lg:grid-cols-5">
           <Reveal from="left" className="lg:col-span-2">
-            <div className="relative overflow-hidden rounded-3xl shadow-xl">
-              <Image src={data.image.src} alt={data.image.alt} width={800} height={600} className="h-auto w-full" />
+            <div className="img-reveal img-zoom relative aspect-[4/5] overflow-hidden rounded-3xl shadow-xl">
+              <Image src={data.image.src} alt={data.image.alt} fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
               <div className="absolute inset-x-5 bottom-5 rounded-2xl bg-white/90 p-5 backdrop-blur">
                 <p className="font-display text-lg font-bold text-navy-900">{data.helpCard.title}</p>
                 <a href={data.helpCard.href} className="mt-1 inline-flex items-center gap-1 font-semibold text-brand-600">

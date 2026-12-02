@@ -44,8 +44,8 @@
         "variants": {
           "IndustrixBanner1": {
             "image": {
-              "src": "/images/hero-power-plant.svg",
-              "alt": "Power plant and transmission towers at sunset"
+              "src": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=2000&q=80",
+              "alt": "High-voltage transmission towers at sunset"
             },
             "titleLine1": "Powering",
             "titleHighlight": "A Brighter",
@@ -88,8 +88,8 @@
         "variants": {
           "IndustrixAbout1": {
             "image": {
-              "src": "/images/about-engineer.svg",
-              "alt": "Engineer reviewing plant data"
+              "src": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80",
+              "alt": "Field engineer testing an electrical panel"
             },
             "experience": {
               "icon": "bolt",
@@ -142,13 +142,13 @@
             "description": "A look inside the plants, farms and grids we have engineered.",
             "categories": ["All", "Renewable", "Power", "Oil & Gas"],
             "items": [
-              { "id": "1", "src": "/images/hero-power-plant.svg", "title": "Combined-Cycle Plant", "category": "Power" },
-              { "id": "2", "src": "/images/gallery-solar-farm.svg", "title": "Solar Farm", "category": "Renewable" },
-              { "id": "3", "src": "/images/gallery-wind-farm.svg", "title": "Wind Farm", "category": "Renewable" },
-              { "id": "4", "src": "/images/gallery-substation.svg", "title": "HV Substation", "category": "Power" },
-              { "id": "5", "src": "/images/gallery-refinery.svg", "title": "Refinery Complex", "category": "Oil & Gas" },
-              { "id": "6", "src": "/images/gallery-hydro-dam.svg", "title": "Hydro Dam", "category": "Renewable" },
-              { "id": "7", "src": "/images/gallery-pipeline.svg", "title": "Gas Pipeline", "category": "Oil & Gas" }
+              { "id": "1", "src": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=2000&q=80", "title": "Power Transmission", "category": "Power" },
+              { "id": "2", "src": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80", "title": "Solar Farm", "category": "Renewable" },
+              { "id": "3", "src": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1600&q=80", "title": "Wind Farm", "category": "Renewable" },
+              { "id": "4", "src": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1600&q=80", "title": "HV Substation", "category": "Power" },
+              { "id": "5", "src": "https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?auto=format&fit=crop&w=1600&q=80", "title": "Refinery Complex", "category": "Oil & Gas" },
+              { "id": "6", "src": "https://images.unsplash.com/photo-1548337138-e87d889cc369?auto=format&fit=crop&w=1600&q=80", "title": "Offshore Wind", "category": "Renewable" },
+              { "id": "7", "src": "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1600&q=80", "title": "Process Plant", "category": "Oil & Gas" }
             ]
           }
         }
@@ -162,10 +162,10 @@
             "description": "Landmark energy projects delivered safely, on time and on budget.",
             "progressLabel": "Progress",
             "projects": [
-              { "id": "1", "image": "/images/gallery-solar-farm.svg", "title": "Sunvalley 500 MW Solar Park", "location": "Rajasthan, India", "capacity": "500 MW", "progress": 100, "status": "Completed" },
-              { "id": "2", "image": "/images/gallery-wind-farm.svg", "title": "Coastal Breeze Wind Farm", "location": "Gujarat, India", "capacity": "320 MW", "progress": 82, "status": "In Progress" },
-              { "id": "3", "image": "/images/gallery-substation.svg", "title": "Northgrid 400 kV Substation", "location": "Punjab, India", "capacity": "400 kV", "progress": 64, "status": "In Progress" },
-              { "id": "4", "image": "/images/gallery-hydro-dam.svg", "title": "Bluewater Hydro Upgrade", "location": "Uttarakhand, India", "capacity": "240 MW", "progress": 100, "status": "Completed" }
+              { "id": "1", "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&q=80", "title": "Sunvalley 500 MW Solar Park", "location": "Rajasthan, India", "capacity": "500 MW", "progress": 100, "status": "Completed" },
+              { "id": "2", "image": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1600&q=80", "title": "Coastal Breeze Wind Farm", "location": "Gujarat, India", "capacity": "320 MW", "progress": 82, "status": "In Progress" },
+              { "id": "3", "image": "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=1600&q=80", "title": "Northgrid 400 kV Substation", "location": "Punjab, India", "capacity": "400 kV", "progress": 64, "status": "In Progress" },
+              { "id": "4", "image": "https://images.unsplash.com/photo-1626885930974-4b69aa21bbf9?auto=format&fit=crop&w=1600&q=80", "title": "Bluewater Hydro Upgrade", "location": "Uttarakhand, India", "capacity": "240 MW", "progress": 100, "status": "Completed" }
             ]
           }
         }
@@ -174,7 +174,7 @@
         "variants": {
           "IndustrixTestimonial1": {
             "images": {
-              "background": "/images/testimonial-refinery-bg.svg",
+              "background": "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=1600&q=80",
               "skyline": "/images/testimonial-skyline.svg",
               "wave": "/images/testimonial-wave.svg"
             },
@@ -184,11 +184,11 @@
             "titleSuffix": "Say",
             "description": "Trusted by industries worldwide for our commitment to quality, safety and innovation.",
             "testimonials": [
-              { "id": "1", "name": "Michael Brown", "role": "Operations Head, ABC Energy", "text": "Excellent service and professional team. Their industrial solutions helped us improve efficiency.", "avatar": "/images/client-michael.svg", "rating": 5 },
-              { "id": "2", "name": "Sarah Johnson", "role": "Project Manager, Global Power Ltd.", "text": "A reliable partner for our industrial projects. Quality, timely delivery and great support.", "avatar": "/images/client-sarah.svg", "rating": 5 },
-              { "id": "3", "name": "David Wilson", "role": "CEO, Industrial Corp", "text": "Their expertise in energy and industrial solutions is truly impressive. Highly recommended!", "avatar": "/images/client-david.svg", "rating": 5 },
-              { "id": "4", "name": "Ananya Rao", "role": "Head of Operations, GridCo", "text": "Flawless substation commissioning. Their safety culture set a new benchmark for our vendors.", "avatar": "/images/client-ananya.svg", "rating": 5 },
-              { "id": "5", "name": "Rajesh Mehta", "role": "COO, Sunvalley Energy", "text": "They delivered our 500 MW solar park two months early. A world-class, responsive team.", "avatar": "/images/client-rajesh.svg", "rating": 5 }
+              { "id": "1", "name": "Michael Brown", "role": "Operations Head, ABC Energy", "text": "Excellent service and professional team. Their industrial solutions helped us improve efficiency.", "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80", "rating": 5 },
+              { "id": "2", "name": "Sarah Johnson", "role": "Project Manager, Global Power Ltd.", "text": "A reliable partner for our industrial projects. Quality, timely delivery and great support.", "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80", "rating": 5 },
+              { "id": "3", "name": "David Wilson", "role": "CEO, Industrial Corp", "text": "Their expertise in energy and industrial solutions is truly impressive. Highly recommended!", "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80", "rating": 5 },
+              { "id": "4", "name": "Ananya Rao", "role": "Head of Operations, GridCo", "text": "Flawless substation commissioning. Their safety culture set a new benchmark for our vendors.", "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=80", "rating": 5 },
+              { "id": "5", "name": "Rajesh Mehta", "role": "COO, Sunvalley Energy", "text": "They delivered our 500 MW solar park two months early. A world-class, responsive team.", "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=300&q=80", "rating": 5 }
             ]
           }
         }
@@ -200,7 +200,7 @@
             "titlePrefix": "Frequently Asked",
             "titleHighlight": "Questions",
             "image": {
-              "src": "/images/gallery-wind-farm.svg",
+              "src": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1600&q=80",
               "alt": "Wind turbines at sunset"
             },
             "helpCard": {
@@ -221,7 +221,7 @@
       "ContactSection": {
         "variants": {
           "IndustrixContact1": {
-            "backgroundImage": "/images/gallery-refinery.svg",
+            "backgroundImage": "https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?auto=format&fit=crop&w=1600&q=80",
             "badge": "Get a Quote",
             "titlePrefix": "Let's power your",
             "titleHighlight": "next project",
@@ -252,7 +252,7 @@
               "alt": "Industrix logo"
             },
             "images": {
-              "refinery": "/images/footer-refinery.svg",
+              "refinery": "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=2000&q=80",
               "waves": "/images/footer-waves.svg"
             },
             "description": "Innovative Energy & Industrial Solutions for a Sustainable Future.",

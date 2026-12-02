@@ -68,7 +68,11 @@ body {
 .reveal {
   opacity: 0;
   transform: translateY(40px);
-  transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  filter: blur(6px);
+  transition:
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.9s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .reveal[data-from="left"] { transform: translateX(-50px); }
 .reveal[data-from="right"] { transform: translateX(50px); }
@@ -76,7 +80,22 @@ body {
 .reveal.is-visible {
   opacity: 1;
   transform: none;
+  filter: none;
 }
+
+/* Photo "curtain" reveal: the image wipes open from the bottom when its Reveal parent appears */
+.img-reveal {
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 1.3s cubic-bezier(0.77, 0, 0.18, 1) 0.15s;
+}
+.reveal.is-visible .img-reveal { clip-path: inset(0 0 0 0); }
+/* ...and settles from a slight zoom */
+.img-zoom img {
+  transform: scale(1.25);
+  transition: transform 1.8s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+}
+.reveal.is-visible .img-zoom img { transform: scale(1); }
+.reveal.is-visible .img-zoom:hover img { transform: scale(1.06); transition-duration: 0.8s; transition-delay: 0s; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -84,5 +103,7 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-  .reveal { opacity: 1; transform: none; }
+  .reveal { opacity: 1; transform: none; filter: none; }
+  .img-reveal { clip-path: none; }
+  .img-zoom img { transform: none; }
 }
